@@ -2,7 +2,7 @@ import unittest
 import random
 from pathlib import Path
 import xml.etree.ElementTree as ET
-from engine import load_items, select_round, score, stats
+from engine import load_items, select_round, record_answer, score, stats
 
 class TestEngine(unittest.TestCase):
     def setUp(self): self.items=load_items()
@@ -34,6 +34,26 @@ class TestEngine(unittest.TestCase):
         rnd,new=select_round(self.items,1,seen,random.Random(12))
         self.assertEqual(len({q['id'] for q in rnd}),20)
         self.assertTrue(all(q['id'] in new for q in self.items if q['level']!=1))
+    def test_repeat_errors(self):
+        rng = random.Random(42)
+        rnd, seen = select_round(self.items, 1, set(), rng)
+        pending = []
+        for q in rnd[:5]:
+            pending = record_answer(pending, q, q['wrong'][0])
+        again, seen = select_round(self.items, 1, seen, rng, pending=pending)
+        ids = {q['id'] for q in again}
+        self.assertEqual(len(ids), 20)
+        self.assertTrue(set(pending) <= ids)
+        pending = record_answer(pending, rnd[0], rnd[0]['correct'])
+        pending = record_answer(pending, rnd[1], rnd[1]['wrong'][0])
+        switched, _ = select_round(self.items, 2, seen, rng, pending=pending)
+        self.assertTrue(set(pending) <= {q['id'] for q in switched})
+        self.assertNotIn(rnd[0]['id'], {q['id'] for q in switched})
+    def test_all_wrong(self):
+        rnd, seen = select_round(self.items, 1, set(), random.Random(1))
+        pending = [q['id'] for q in rnd]
+        again, _ = select_round(self.items, 1, seen, random.Random(2), pending=pending)
+        self.assertEqual({q['id'] for q in again}, set(pending))
     def test_score(self):
         self.assertEqual(score([{'chosen':'a','correct':'a'},{'chosen':'a','correct':'b'}]),1)
     def test_svg_steps(self):

@@ -2,7 +2,7 @@ from pathlib import Path
 import base64
 import re
 import streamlit as st
-from engine import load_items, select_round, score, LEVELS, NOTES, ROUND_SIZE
+from engine import load_items, select_round, record_answer, score, LEVELS, NOTES, ROUND_SIZE
 
 st.set_page_config(page_title='Rechtschreibinsel', page_icon='🏝️', layout='centered')
 
@@ -30,11 +30,11 @@ st.markdown('''<style>
 </style>''', unsafe_allow_html=True)
 
 s = st.session_state
-for key, val in {'stage':'home', 'round':[], 'answers':[], 'idx':0, 'seen':set(), 'serial':0, 'level':1}.items():
+for key, val in {'stage':'home', 'round':[], 'answers':[], 'idx':0, 'seen':set(), 'pending':[], 'serial':0, 'level':1}.items():
     if key not in s: s[key]=val
 
 def begin(level):
-    s.round, s.seen = select_round(ITEMS, level, s.seen)
+    s.round, s.seen = select_round(ITEMS, level, s.seen, pending=s.pending)
     s.answers, s.idx, s.stage, s.level = [], 0, 'play', level
     s.serial += 1
 
@@ -42,6 +42,7 @@ def choose(option):
     if s.stage != 'play' or len(s.answers) != s.idx: return
     q = s.round[s.idx]
     s.answers.append({**q, 'chosen':option})
+    s.pending = record_answer(s.pending, q, option)
 
 def advance():
     if s.stage != 'play' or len(s.answers) != s.idx+1: return
@@ -93,7 +94,7 @@ else:
     if points == 20: st.balloons()
     wrong = [a for a in s.answers if a['chosen'] != a['correct']]
     if wrong:
-        with st.expander(f'Diese {len(wrong)} Wörter kannst du noch üben', expanded=True):
+        with st.expander(f'Diese {len(wrong)} Wörter übst du in der nächsten Runde noch einmal', expanded=True):
             for a in wrong:
                 st.markdown(f'**{a["correct"]}** (gewählt: {a["chosen"]})')
                 if a['sentence']: st.caption(a['sentence'].replace('___',a['correct']))

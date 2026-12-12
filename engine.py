@@ -51,14 +51,17 @@ def load_items(path=None):
                           wrong=wrong, sentence=sentence))
     return items
 
-def select_round(items, level, seen, rng=None, size=ROUND_SIZE):
-    """Möglichst keine Wiederholung; bei Poolende wird nur der gewählte Bereich zurückgesetzt."""
+def select_round(items, level, seen, rng=None, size=ROUND_SIZE, pending=None):
+    """Fehler zuerst (auch bei Stufenwechsel), danach möglichst neue Aufgaben."""
     rng = rng or random.Random()
     pool = [q for q in items if level == 0 or q['level'] == level]
     if len(pool) < size:
         raise ValueError('Zu wenige Aufgaben für diese Auswahl.')
-    fresh = [q for q in pool if q['id'] not in seen]
-    selected = rng.sample(fresh, min(size, len(fresh)))
+    by_id = {q['id']: q for q in items}
+    selected = [by_id[k] for k in dict.fromkeys(pending or []) if k in by_id][:size]
+    selected_ids = {q['id'] for q in selected}
+    fresh = [q for q in pool if q['id'] not in seen and q['id'] not in selected_ids]
+    selected += rng.sample(fresh, min(size - len(selected), len(fresh)))
     if len(selected) < size:
         selected_ids = {q['id'] for q in selected}
         seen = set(seen) - {q['id'] for q in pool}
@@ -71,6 +74,14 @@ def select_round(items, level, seen, rng=None, size=ROUND_SIZE):
         rng.shuffle(opts)
         result.append({**q, 'options': opts})
     return result, set(seen) | {q['id'] for q in selected}
+
+
+def record_answer(pending, item, option):
+    """Richtige Antwort entfernt den Fehler, falsche reiht ihn hinten ein."""
+    result = [k for k in pending if k != item['id']]
+    if option != item['correct']:
+        result.append(item['id'])
+    return result
 
 
 def score(answers):

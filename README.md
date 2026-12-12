@@ -43,3 +43,6 @@ Tests ohne Streamlit: `python -m unittest test_engine.py`.
 
 ## GitHub Pages (optional)
 Unter Settings → Pages den Branch `main` und `/ (root)` auswählen. `index.html` enthält dieselbe eigenständige Browser-Version.
+
+## Fehler wiederholen
+Falsch beantwortete Aufgaben werden in die nächste 20er-Runde übernommen, auch bei einem Stufenwechsel. Richtige Antworten entfernen sie aus der Fehlerliste. Die übrigen Plätze werden möglichst mit neuen Aufgaben gefüllt. Die HTML-Version speichert die Fehlerliste lokal im Browser, die Streamlit-Version innerhalb der laufenden Sitzung.
