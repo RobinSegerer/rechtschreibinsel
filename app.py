@@ -54,7 +54,7 @@ if s.stage == 'home':
     st.write('Wähle die richtige Schreibweise und baue dir deine eigene Insel. Jede richtige Antwort bringt ein neues Bauteil!')
     island(12)
     st.subheader('Wie möchtest du spielen?')
-    for level, desc in [(1,'Entdecker · kurze und häufige Wörter'),(2,'Abenteurer · knifflige Wörter und Rechtschreibregeln'),(3,'Wortprofi · lange Wörter und Satzlücken'),(0,'Bunte Mischung · aus allen Stufen')]:
+    for level, desc in [(1,'Entdecker · kurze und häufige Wörter'),(2,'Abenteurer · knifflige Wörter und Rechtschreibregeln'),(3,'Wortprofi · lange Wörter und Satzlücken'),(4,'Wortprofi Plus · besonders knifflige Wörter (bis 7. Klasse)'),(0,'Bunte Mischung · aus allen Stufen')]:
         st.button(desc, key=f'level_{level}', on_click=begin, args=(level,), use_container_width=True, type='primary' if level==1 else 'secondary')
     st.caption(f'{len(ITEMS)} Aufgaben · Schweizer Rechtschreibung · ohne Zeitdruck')
 elif s.stage == 'play':

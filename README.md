@@ -1,6 +1,6 @@
 # Rechtschreibinsel
 
-Eine kleine Rechtschreib-App für Kinder. Schweizer Rechtschreibung (ss statt ß), drei grob nach Schwierigkeit gestufte Wortpools, 20 Aufgaben pro Runde. Bei richtigen Antworten wird jeweils ein neues Element der Insel sichtbar. Falsche Antworten werden direkt korrigiert; es gehen keine gesammelten Elemente verloren. Am Schluss gibt es eine Übersicht der Fehler. Kein Zeitlimit, keine Anmeldung, kein API-Key.
+Eine kleine Rechtschreib-App für Kinder. Schweizer Rechtschreibung (ss statt ß), vier grob nach Schwierigkeit gestufte Wortpools, 20 Aufgaben pro Runde. Bei richtigen Antworten wird jeweils ein neues Element der Insel sichtbar. Falsche Antworten werden direkt korrigiert; es gehen keine gesammelten Elemente verloren. Am Schluss gibt es eine Übersicht der Fehler. Kein Zeitlimit, keine Anmeldung, kein API-Key.
 
 ## Sofort im Browser (ohne Python)
 
@@ -49,3 +49,6 @@ Falsch beantwortete Aufgaben werden in die nächste 20er-Runde übernommen, auch
 
 ## Korpusrevision
 Siehe [Korpusrevision](KORPUS_REVISION.md). Die optionale fünfte Spalte in `aufgaben.txt` überschreibt die Kategorie eines einzelnen Items, ohne dessen ID zu verändern. Zwei Optionen sind bei gezielten Kontrasten bewusst zulässig.
+
+## Erweiterung auf 978 Aufgaben
+`aufgaben_erweiterung.json` enthält 500 zusätzliche Aufgaben mit stabilen IDs. Stufen: Entdecker 204, Abenteurer 388, Wortprofi 126, Wortprofi Plus 260. Siehe [Änderungsprotokoll](ERWEITERUNG_REVIEW.md). Beide Browser-Dateien enthalten den vollständigen Pool.

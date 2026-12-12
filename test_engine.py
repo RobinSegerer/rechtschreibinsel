@@ -17,7 +17,7 @@ class TestEngine(unittest.TestCase):
         self.assertTrue(all(v>=100 for v in stats(self.items).values()))
     def test_review_corrections(self):
         by_id = {q['id']: q for q in self.items}
-        self.assertEqual(len(by_id), 478)
+        self.assertEqual(len(by_id), 978)
         self.assertEqual(by_id['w0447']['correct'], 'Bestes')
         self.assertEqual(by_id['w0447']['wrong'], ['bestes'])
         self.assertEqual(by_id['w0059']['category'], 'Umlaute und Zwielaute')
@@ -25,8 +25,17 @@ class TestEngine(unittest.TestCase):
         self.assertEqual(by_id['w0318']['category'], 'Wörter mit schwierigen Silben')
         for key in ('w0107', 'w0192', 'w0230', 'w0452'):
             self.assertIn('___', by_id[key]['sentence'])
+    def test_extension(self):
+        self.assertEqual(dict(stats(self.items)), {1: 204, 2: 388, 3: 126, 4: 260})
+        by_id = {q['id']: q for q in self.items}
+        self.assertEqual(by_id['w0763']['correct'], 'atmosphärisch')
+        self.assertEqual(by_id['w0845']['correct'], 'konsequenterweise')
+        self.assertEqual(by_id['w0960']['sentence'], 'Das kommt mir gerade ___.')
+        rnd, _ = select_round(self.items, 4, set(), random.Random(42))
+        self.assertEqual(len(rnd), 20)
+        self.assertTrue(all(q['level'] == 4 for q in rnd))
     def test_rounds(self):
-        for level in range(4):
+        for level in range(5):
             seen=set(); rng=random.Random(42)
             for _ in range(5):
                 rnd,new=select_round(self.items,level,seen,rng)

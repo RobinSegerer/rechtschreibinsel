@@ -1,11 +1,12 @@
 """Aufgabenpool und Spiellogik ohne externe Abhängigkeiten."""
 from pathlib import Path
 import random
+import json
 import re
 from collections import Counter
 
 ROUND_SIZE = 20
-LEVELS = {1: 'Entdecker', 2: 'Abenteurer', 3: 'Wortprofi'}
+LEVELS = {1: 'Entdecker', 2: 'Abenteurer', 3: 'Wortprofi', 4: 'Wortprofi Plus'}
 NOTES = {
     "Doppelkonsonanten": "Nach einem kurzen betonten Vokal schreibt man häufig einen doppelten Konsonanten, wenn nur ein Konsonantenlaut folgt. Für k und z schreibt man dann meist ck und tz. In zusammengesetzten Wörtern bleiben die Wortbausteine erhalten.",
     "ie oder i": "Ein langes i schreibt man häufig ie. Einige Wörter werden jedoch mit i geschrieben – diese kannst du dir als Merkwörter einprägen.",
@@ -23,6 +24,7 @@ NOTES = {
 }
 
 def load_items(path=None):
+    include_extension = path is None
     path = Path(path) if path else Path(__file__).with_name('aufgaben.txt')
     items, seen = [], set()
     level, category = None, None
@@ -52,6 +54,18 @@ def load_items(path=None):
             raise ValueError(f'Keine brauchbare falsche Lösung in Zeile {lineno}: {raw}')
         items.append(dict(id=f'w{lineno:04}', level=level, category=item_category, correct=correct,
                           wrong=wrong, sentence=sentence))
+    if include_extension:
+        extra = json.loads(Path(__file__).with_name('aufgaben_erweiterung.json').read_text(encoding='utf-8'))
+        ids = {q['id'] for q in items}
+        for q in extra:
+            key = (q['correct'], q['sentence'])
+            if q['id'] in ids or key in seen:
+                raise ValueError(f'Doppelte Aufgabe: {q["id"]}')
+            if q['level'] not in LEVELS or q['category'] not in NOTES or not q['wrong'] or q['correct'] in q['wrong']:
+                raise ValueError(f'Ungültige Aufgabe: {q["id"]}')
+            ids.add(q['id'])
+            seen.add(key)
+            items.append(q)
     return items
 
 def select_round(items, level, seen, rng=None, size=ROUND_SIZE, pending=None):
