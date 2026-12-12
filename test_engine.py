@@ -2,7 +2,7 @@ import unittest
 import random
 from pathlib import Path
 import xml.etree.ElementTree as ET
-from engine import load_items, select_round, record_answer, score, stats
+from engine import load_items, select_round, record_answer, score, stats, ROUND_SIZE
 
 class TestEngine(unittest.TestCase):
     def setUp(self): self.items=load_items()
@@ -32,15 +32,16 @@ class TestEngine(unittest.TestCase):
         self.assertEqual(by_id['w0845']['correct'], 'konsequenterweise')
         self.assertEqual(by_id['w0960']['sentence'], 'Das kommt mir gerade ___.')
         rnd, _ = select_round(self.items, 4, set(), random.Random(42))
-        self.assertEqual(len(rnd), 20)
+        self.assertEqual(len(rnd), ROUND_SIZE)
         self.assertTrue(all(q['level'] == 4 for q in rnd))
     def test_rounds(self):
         for level in range(5):
             seen=set(); rng=random.Random(42)
-            for _ in range(5):
+            pool_size = sum(level == 0 or q['level'] == level for q in self.items)
+            for _ in range(min(5, pool_size // ROUND_SIZE)):
                 rnd,new=select_round(self.items,level,seen,rng)
                 ids={q['id'] for q in rnd}
-                self.assertEqual(len(ids),20)
+                self.assertEqual(len(ids), ROUND_SIZE)
                 self.assertFalse(ids & seen)
                 self.assertTrue(ids<=new)
                 for q in rnd:
@@ -51,7 +52,7 @@ class TestEngine(unittest.TestCase):
     def test_exhaustion(self):
         seen={q['id'] for q in self.items}
         rnd,new=select_round(self.items,1,seen,random.Random(12))
-        self.assertEqual(len({q['id'] for q in rnd}),20)
+        self.assertEqual(len({q['id'] for q in rnd}), ROUND_SIZE)
         self.assertTrue(all(q['id'] in new for q in self.items if q['level']!=1))
     def test_repeat_errors(self):
         rng = random.Random(42)
@@ -61,7 +62,7 @@ class TestEngine(unittest.TestCase):
             pending = record_answer(pending, q, q['wrong'][0])
         again, seen = select_round(self.items, 1, seen, rng, pending=pending)
         ids = {q['id'] for q in again}
-        self.assertEqual(len(ids), 20)
+        self.assertEqual(len(ids), ROUND_SIZE)
         self.assertTrue(set(pending) <= ids)
         pending = record_answer(pending, rnd[0], rnd[0]['correct'])
         pending = record_answer(pending, rnd[1], rnd[1]['wrong'][0])
@@ -77,6 +78,6 @@ class TestEngine(unittest.TestCase):
         self.assertEqual(score([{'chosen':'a','correct':'a'},{'chosen':'a','correct':'b'}]),1)
     def test_svg_steps(self):
         root=ET.parse(Path(__file__).with_name('insel.svg')).getroot()
-        self.assertEqual([int(e.attrib['data-step']) for e in root.iter() if 'data-step' in e.attrib],list(range(1,21)))
+        self.assertEqual([int(e.attrib['data-step']) for e in root.iter() if 'data-step' in e.attrib],list(range(1, ROUND_SIZE + 1)))
 
 if __name__=='__main__': unittest.main()

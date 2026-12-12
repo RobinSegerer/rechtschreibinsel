@@ -16,7 +16,7 @@ SVG = Path(__file__).with_name('insel.svg').read_text(encoding='utf-8')
 def island(points):
     svg = re.sub(r'<g data-step="(\d+)"', lambda m: m.group(0) + (' style="display:none"' if int(m[1]) > points else ''), SVG)
     encoded = base64.b64encode(svg.encode()).decode()
-    st.markdown(f'<img src="data:image/svg+xml;base64,{encoded}" alt="Deine Insel: {points} von 20 Bauteilen" style="width:100%;max-height:26vh;object-fit:contain;border-radius:20px;display:block;">', unsafe_allow_html=True)
+    st.markdown(f'<img src="data:image/svg+xml;base64,{encoded}" alt="Deine Insel: {points} von {ROUND_SIZE} Bauteilen" style="width:100%;max-height:26vh;object-fit:contain;border-radius:20px;display:block;">', unsafe_allow_html=True)
 
 st.markdown('''<style>
 .block-container{max-width:760px;padding-top:1rem;padding-bottom:1rem}
@@ -52,11 +52,11 @@ def advance():
 st.title('Rechtschreibinsel')
 if s.stage == 'home':
     st.write('Wähle die richtige Schreibweise und baue dir deine eigene Insel. Jede richtige Antwort bringt ein neues Bauteil!')
-    island(12)
+    island(18)
     st.subheader('Wie möchtest du spielen?')
     for level, desc in [(1,'Entdecker · kurze und häufige Wörter'),(2,'Abenteurer · knifflige Wörter und Rechtschreibregeln'),(3,'Wortprofi · lange Wörter und Satzlücken'),(4,'Wortprofi Plus · besonders knifflige Wörter (bis 7. Klasse)'),(0,'Bunte Mischung · aus allen Stufen')]:
         st.button(desc, key=f'level_{level}', on_click=begin, args=(level,), use_container_width=True, type='primary' if level==1 else 'secondary')
-    st.caption(f'{len(ITEMS)} Aufgaben · Schweizer Rechtschreibung · ohne Zeitdruck')
+    st.caption(f'{ROUND_SIZE} Aufgaben pro Runde · {len(ITEMS)} Aufgaben · Schweizer Rechtschreibung · ohne Zeitdruck')
 elif s.stage == 'play':
     q = s.round[s.idx]
     answered = len(s.answers) > s.idx
@@ -90,13 +90,13 @@ else:
     st.subheader('Deine Insel ist fertig für heute!')
     island(points)
     st.markdown(f'### {points} von {ROUND_SIZE} richtig – {points} Bauteile!')
-    st.write('Alle 20 geschafft! ' + ('Du hast die ganze Insel freigeschaltet.' if points==20 else 'Du hast dein Bestes gegeben. In der nächsten Runde kannst du wieder eine Insel bauen.'))
-    if points == 20: st.balloons()
+    st.write(f'Alle {ROUND_SIZE} geschafft! ' + ('Du hast die ganze Insel freigeschaltet.' if points==ROUND_SIZE else 'Du hast dein Bestes gegeben. In der nächsten Runde kannst du wieder eine Insel bauen.'))
+    if points == ROUND_SIZE: st.balloons()
     wrong = [a for a in s.answers if a['chosen'] != a['correct']]
     if wrong:
         with st.expander(f'Diese {len(wrong)} Wörter übst du in der nächsten Runde noch einmal', expanded=True):
             for a in wrong:
                 st.markdown(f'**{a["correct"]}** (gewählt: {a["chosen"]})')
                 if a['sentence']: st.caption(a['sentence'].replace('___',a['correct']))
-    st.button('Neue 20 Aufgaben', on_click=begin, args=(s.level,), key='again', type='primary', use_container_width=True)
+    st.button(f'Neue {ROUND_SIZE} Aufgaben', on_click=begin, args=(s.level,), key='again', type='primary', use_container_width=True)
     st.button('Andere Schwierigkeitsstufe', on_click=lambda: s.update(stage='home'), key='home', use_container_width=True)

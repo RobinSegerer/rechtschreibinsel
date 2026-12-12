@@ -1,6 +1,6 @@
 # Rechtschreibinsel
 
-Eine kleine Rechtschreib-App für Kinder. Schweizer Rechtschreibung (ss statt ß), vier grob nach Schwierigkeit gestufte Wortpools, 20 Aufgaben pro Runde. Bei richtigen Antworten wird jeweils ein neues Element der Insel sichtbar. Falsche Antworten werden direkt korrigiert; es gehen keine gesammelten Elemente verloren. Am Schluss gibt es eine Übersicht der Fehler. Kein Zeitlimit, keine Anmeldung, kein API-Key.
+Eine kleine Rechtschreib-App für Kinder. Schweizer Rechtschreibung (ss statt ß), vier grob nach Schwierigkeit gestufte Wortpools, 30 Aufgaben pro Runde. Bei richtigen Antworten wird jeweils ein neues Element der Insel sichtbar. Falsche Antworten werden direkt korrigiert; es gehen keine gesammelten Elemente verloren. Am Schluss gibt es eine Übersicht der Fehler. Kein Zeitlimit, keine Anmeldung, kein API-Key.
 
 ## Sofort im Browser (ohne Python)
 
@@ -34,7 +34,7 @@ Die HTML-Version nach Änderungen mit `python build_html.py` neu erzeugen. Der A
 - `app.py`: Streamlit-Oberfläche
 - `engine.py`: Aufgabenpool, Rundenauswahl und Auswertung
 - `aufgaben.txt`: Korpus
-- `insel.svg`: Insel mit 20 separat einblendbaren Elementen
+- `insel.svg`: Insel mit 30 separat einblendbaren Elementen
 - `build_html.py`: Generator der eigenständigen HTML-App
 - `Rechtschreibinsel.html`: Offline-App
 - `test_engine.py`: Tests der Spiellogik
@@ -45,7 +45,7 @@ Tests ohne Streamlit: `python -m unittest test_engine.py`.
 Unter Settings → Pages den Branch `main` und `/ (root)` auswählen. `index.html` enthält dieselbe eigenständige Browser-Version.
 
 ## Fehler wiederholen
-Falsch beantwortete Aufgaben werden in die nächste 20er-Runde übernommen, auch bei einem Stufenwechsel. Richtige Antworten entfernen sie aus der Fehlerliste. Die übrigen Plätze werden möglichst mit neuen Aufgaben gefüllt. Die HTML-Version speichert die Fehlerliste lokal im Browser, die Streamlit-Version innerhalb der laufenden Sitzung.
+Falsch beantwortete Aufgaben werden in die nächste 30er-Runde übernommen, auch bei einem Stufenwechsel. Richtige Antworten entfernen sie aus der Fehlerliste. Die übrigen Plätze werden möglichst mit neuen Aufgaben gefüllt. Die HTML-Version speichert die Fehlerliste lokal im Browser, die Streamlit-Version innerhalb der laufenden Sitzung.
 
 ## Korpusrevision
 Siehe [Korpusrevision](KORPUS_REVISION.md). Die optionale fünfte Spalte in `aufgaben.txt` überschreibt die Kategorie eines einzelnen Items, ohne dessen ID zu verändern. Zwei Optionen sind bei gezielten Kontrasten bewusst zulässig.

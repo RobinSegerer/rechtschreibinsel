@@ -5,7 +5,7 @@ import json
 import re
 from collections import Counter
 
-ROUND_SIZE = 20
+ROUND_SIZE = 30
 LEVELS = {1: 'Entdecker', 2: 'Abenteurer', 3: 'Wortprofi', 4: 'Wortprofi Plus'}
 NOTES = {
     "Doppelkonsonanten": "Nach einem kurzen betonten Vokal schreibt man häufig einen doppelten Konsonanten, wenn nur ein Konsonantenlaut folgt. Für k und z schreibt man dann meist ck und tz. In zusammengesetzten Wörtern bleiben die Wortbausteine erhalten.",
