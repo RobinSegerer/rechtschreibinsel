@@ -1,0 +1,495 @@
+# Rechtschreibinsel – Aufgabenpool (bereinigte Version)
+@1|Doppelkonsonanten
+Sonne|Sone|Sonnee
+Ball|Bal|Bahll
+Mutter|Muter|
+Wasser|Waser|
+Teller|Teler|
+Löffel|Löfel|
+Kissen|Kisen|
+Tasse|Tase|
+Kanne|Kane|
+Puppe|Pupe|
+Zimmer|Zimer|
+Sommer|Somer|
+Winter|Winnter|Wintter
+Brille|Brile|
+Butter|Buter|
+Hammer|Hamer|
+Koffer|Kofer|
+Wolle|Wole|
+Kette|Kete|
+Affe|Afe|
+Bett|Bet|
+Schiff|Schif|
+Schmetterling|Schmeterling|
+Ritter|Riter|
+Trommel|Tromel|
+Rolle|Role|Rollee
+rennen|renen|
+fallen|falen|
+kommen|komen|
+sammeln|sameln|
+sitzen|sizen|sittzen
+offen|ofen||Die Tür steht ___.
+lecker|leker|leckker
+@1|ie oder i
+Biene|Bine|Bihne
+Brief|Brif|Brihf
+Tier|Tir|Tihr
+Lied|Lid|Liehd|Wir singen ein ___.
+Spiel|Spil|Spiehl
+Wiese|Wise|Wiehse
+Ziege|Zige|Ziehge
+Fliege|Flige|Fliehge
+Spiegel|Spigel|Spiehgel
+Stiefel|Stifel|Stiehfel
+Dieb|Dib|Diehb
+Sieb|Sib|Siehb
+Knie|Kni|Knieh
+Schiene|Schine|
+fliegen|fligen|fliehgen
+lieben|liben|liehben
+sieben|siben|siebben
+schieben|schiben|schiehben
+mieten|miten|miehten
+giessen|gisen|giesen
+tief|tif|tiehf
+viel|vil|viehl
+leise|laise|leisse
+Fisch|Fiesch|Fissch
+Milch|Mielch|Millch
+Kind|Kiend|Kinnd
+Wind|Wiend|Winnd
+Wichtel|Wiechtel|
+Insel|Iensel|Innsel
+Kiste|Kieste|Kisste
+@1|Sch, ch, sp und st
+Schule|Schuhle|Shule
+Schuh|Shuh|Schu
+Schaf|Shaf|Schafh
+Schnee|Shnee|Schne
+Schere|Shere|Schehre
+Schlange|Shlange|Schlangge
+Schlüssel|Schlüsel|Shlüssel
+Schrank|Shrank|Schranck
+Frosch|Frosh|Fros
+Tisch|Tish|Tissch
+Buch|Buh|Buchh
+Dach|Dah|Dachh
+Loch|Loh|Lochh
+Licht|Liht|Lichht
+Nacht|Naht|Nachht|In der ___ ist es dunkel.
+Küche|Kühe|Küsche|Wir kochen in der ___.
+Bauch|Bauh|Bausch|Mein ___ tut weh.
+Stern|Shtern|Schtern
+Stein|Shtein|Schtein
+Stuhl|Schtuhl|Stul
+Strasse|Schtrasse|Strase
+Spinne|Schpinne|Spine
+Spatz|Schpatz|Spaz
+springen|schpringen|sprinngen
+sprechen|schprechen|
+stehen|schtehen|stehnn
+stark|schtark|starck
+@1|Umlaute und Zwielaute
+Mäuse|Meuse|Mäusse
+Häuser|Heuser|Häusser
+Bäume|Beume|Bäumme
+Träume|Treume|Träumme
+Räuber|Reuber|
+Läufer|Leufer|
+Mädchen|Medchen|
+Äpfel|Epfel|Äppfel
+Hände|Hende|Hännde
+Bälle|Belle|Bäle
+Wälder|Welder|Wällder
+Gärten|Gerten|Gärtten
+Käse|Kese|Kässe
+Löwe|Löhwe|Löwew
+Vögel|Vöggel|Vögell
+Möhre|Möre|Möhrre
+König|Könnig|Könieg
+Tür|Türr|Thür
+Füsse|Füse|
+Blüte|Blütte|Blühte
+Eule|Eulle|Oile
+Beutel|Boitel|Beuttel
+heute|hoite|heutte
+Freude|Froide|Freudde
+Feuer|Foier|Feuher
+Auto|Autto|
+Maus|Mauhs|Mauss
+Haus|Hauhs|Hauss
+Baum|Baumm|
+Zaun|Zaunn|Zaunh
+Seil|Sail|Seill
+Eis|Ais|Eiss
+Kleid|Klaid|Kleidd
+Reise|Raise|Reisse
+@1|Endlaute
+Hund|Hunt|Hunnd
+Rad|Rat|Radd|Das ___ am Fahrrad ist kaputt.
+Wald|Walt|Walld
+Bild|Bilt|Billd
+Pferd|Pfert|Pferdd
+Hand|Hant|Hannd
+Mund|Munt|Munnd
+Sand|Sant|Sannd
+Berg|Berk|Bergg
+Zwerg|Zwerk|Zwergg
+Tag|Tak|Tagg
+Weg|Wek|Wegg
+Zug|Zuk|Zugg
+Flug|Fluk|Flugg
+Korb|Korp|Korbb
+Lob|Lop|Lobb
+gelb|gelp|gelbb
+rund|runt|runnd
+lieb|liep|liebb
+klug|kluk|klugg
+@2|Doppelkonsonanten
+Gewitter|Gewiter|
+Gewimmel|Gewimel|Gewimml
+Bagger|Bager|
+Waffel|Wafel|
+Messer|Meser|
+Schüssel|Schüsel|Schüssell
+Treppe|Trepe|
+Pudding|Puding|
+Klassenzimmer|Klasenzimmer|Klassenzimer
+Fahrrad|Fahrad|
+Flosse|Flose|
+Pfütze|Pfüze|Pfüttze
+Mütze|Müze|Müttze
+Katze|Kaze|Kattze
+Schatz|Schaz|Schattz
+Blitz|Bliz|Blittz
+Satz|Saz|Sattz
+Witz|Wiz|Wittz
+Wecker|Weker|Wekker
+Zucker|Zuker|Zukker
+Bäcker|Bäker|Bäkker
+Decke|Deke|Dekke
+Schnecke|Schneke|Schnekke
+Brücke|Brüke|Brükke
+Ecke|Eke|Ekke
+Jacke|Jake|Jakke
+Socken|Soken|Sokken
+Rucksack|Ruksack|Rukksak
+backen|baken|bakken
+packen|paken|pakken
+füttern|fütern|
+klettern|kletern|
+schwimmen|schwimen|
+essen|esen|
+wissen|wisen|
+vergessen|vergesen|
+flüstern|flüsstern|
+@2|Dehnungs-h und lange Vokale
+Zahn|Zan|Zahnn
+Zahl|Zal|Zahll
+Uhr|Ur|Uhrr
+Ohr|Or|Ohrr
+Huhn|Hun|Huhnn
+Stuhlbein|Stulbein|Stuhlbeinn
+Fahne|Fane|Fahhne
+Bahn|Ban|Bahnn
+Hahn|Han|Hahnn
+Bohne|Bone|Bohhne
+Sohn|Son|Sohhn
+Höhle|Höle|
+Bühne|Büne|
+Stroh|Stro|Strohh
+Schuhe|Schue|Schuhhe
+Reh|Re|Rehh
+Floh|Flo|Flohh
+Mehl|Mel|Mehll
+Fehler|Feler|Fehller
+Lehrer|Lerer|Lehrerr
+Fohlen|Folen|Fohllen
+Frühling|Früling|Frühlling
+Gefühl|Gefül|Gefühll
+Nahrung|Narung|Nahrrung
+fahren|faren|fahrren
+zahlen|zalen|
+zählen|zälen|zähllen
+wählen|wälen|wähllen
+wohnen|wonen|wohnnen
+fehlen|felen|
+fühlen|fülen|fühllen
+nehmen|nemen|
+sehen|seen|sehnn
+gehen|geen|gehenn
+drehen|dreen|drehhen
+Nähe|Näe|Nähhe
+Ruhe|Rue|Ruhhe
+See|Se|
+Meer|Mer|Meehr|Wir schwimmen im ___.
+Tee|Te|Teeh
+Boot|Bot|Boht
+Zoo|Zo|Zooh
+Moos|Mos|Mohs
+Waage|Wage|Wahge|Die ___ zeigt das Gewicht an.
+Saal|Sal|Sahl
+Haar|Har|Hahr
+Paar|Par|Pahr|Ein ___ Schuhe steht vor der Tür.
+@2|ie oder i
+Frieden|Friden|Friehden
+Riese|Rise|Riehse
+Kiesel|Kisel|Kiehsel
+Schwierigkeit|Schwirigkeit|Schwiehrigkeit
+Maschine|Maschiene|Maschihne
+Kaninchen|Kanienchen|Kaninnchen
+Tiger|Tieger|Tihger
+Biber|Bieber|Bihber
+Igel|Iegel|Iggel
+Lilie|Lillie|
+Familie|Familije|Famillie
+Musik|Musiek|Mussik
+Papier|Papir|Pappier
+Klavier|Klavir|Klawier
+Linie|Linije|Lienie
+Ferien|Ferijen|
+Medizin|Medizien|Meddizin
+Schiedsrichter|Schidsrichter|
+vielleicht|vileicht|vielleigt
+schwierig|schwirig|schwiehrig
+verlieren|verliren|verliehren
+schliessen|schlissen|
+ziehen|zien|ziehhen
+frieren|friren|friehren
+kriechen|krichen|kriechhen
+schiessen|schisen||Wir ___ den Ball ins Tor.
+@2|Umlaute und Wortfamilien
+Bäckerei|Beckerei|Bäkkerei
+Gepäck|Gepeck|Gepäk
+Gebäude|Gebeude|Gebäudde
+Geräusch|Gereusch|Geräuschh
+Gespräch|Gesprech|Gesprähch
+Geschäft|Gescheft|Geschäfft
+Getränk|Getrenk|Getränck
+Gefängnis|Gefengnis|Gefängniss
+Verkäufer|Verkeufer|Verkäuffer
+Kräuter|Kreuter|Kräutter
+Sträucher|Streucher|
+Blätter|Bletter|Bläter
+Körbe|Körrbe|Körbbe
+Zähne|Zäne|Zähnne
+Bücher|Bühcher|
+Früchte|Früschte|Früchteh
+Grüsse|Grüse|
+träumen|treumen|
+säubern|seubern|säubbern
+aufwärmen|aufwermen|
+erzählen|erzälen|erzehlen
+gefährlich|gefärlich|geferlich
+kräftig|kreftig|kräfftig
+jährlich|järlich|jehrlich
+@2|Vor- und Nachsilben
+verkaufen|ferkaufen|verckaufen
+versuchen|fersuchen|versuhen
+verstecken|ferstecken|verstekken
+Verkehr|Ferkehr|Verker
+verwandt|ferwandt|verwannt
+verzeihen|ferzeihen|verzeihhen
+Vorsicht|Forsicht|
+Vogelhaus|Fogelhaus|Vogelhauss
+Vater|Fater|Vatter
+vollständig|follständig|volständig
+Vorrat|Forrat|Vorat
+vorbei|forbei|vorbai
+Erlebnis|Erlebniss|Erlebbnis
+Geheimnis|Geheimniss|Gehaimnis
+Zeugnis|Zeugniss|Zeuknis
+Ergebnis|Ergebniss|Ergebnies
+Freundschaft|Freuntschaft|Freundschafft
+Landschaft|Lantschaft|Landschafft
+Mannschaft|Manschaft|Mannschafft
+Nachbarschaft|Nahbarschaft|Nachbarschafft
+Ehrlichkeit|Erlichkeit|Ehrlichkait
+Gesundheit|Gesuntheit|Gesundhait
+Krankheit|Kranckheit|Krankhait
+Pünktlichkeit|Püncktlichkeit|Pünktlichkait
+Möglichkeit|Möglichkait|
+@2|Endlaute
+Abend|Abent|Abendd
+Brotkorb|Brotkorp|Brotkorbb
+Kleidungsstück|Kleidungstück|Kleidungsstük
+Geld|Gelt|Gelld
+Gold|Golt|Golld
+Feld|Felt|Felld
+Staub|Staup|Staubb
+Laub|Laup|Laubb
+Urlaub|Urlaup|Urlaubb
+Obst|Opst|Obbst
+Herbst|Herpst|Herbbst
+Krebs|Kreps|Krebbs
+Krug|Kruk|Krugg
+Teig|Teik|Teigg
+Geburtstag|Geburtstak|Geburztag
+aufgeregt|aufgerekt|aufgerregt
+gesund|gesunt|gesunnd
+fremd|fremt|fremmd
+wild|wilt|willd
+mutig|mutik|muttig
+fertig|fertik|ferttig
+richtig|richtik|
+@3|Anspruchsvolle Wörter
+Abenteuer|Abenteur|
+Adresse|Addresse|Adrese
+Apotheke|Apoteke|Appotheke
+Bibliothek|Bibliotek|Bibbliothek
+Computer|Computter|
+Detektiv|Detektif|Detecktiv
+Dinosaurier|Dinnosaurier|
+Elefant|Ellefant|Elefannt
+Experiment|Experriment|
+Fantasie|Fantassie|
+Fotografie|Fotograffie|
+Giraffe|Girafe|Girraffe
+Gymnasium|Gimnasium|Gymnassium
+Insekt|Inseckt|Innsekt
+Instrument|Instrumment|Instrrument
+Känguru|Känguruhh|Kängurru
+Katastrophe|Katastrrophe|Katastrohpe
+Krokodil|Krockodil|Krokodiell
+Labyrinth|Labyrint|Labyrrinth
+Marienkäfer|Marienkefer|Marienkäffer
+Mathematik|Matematik|Mathematick
+Mikroskop|Mikroskopp|
+Museum|Museumm|Musseum
+Orchester|Orckester|
+Pinguin|Pingguin|Pinguien
+Polizei|Pollizei|Polizai
+Prinzessin|Prinzesin|
+Reptil|Reptiel|Repptil
+Rhythmus|Rythmus|Rhytmus
+Roboter|Robboter|Robotter
+Schokolade|Schockolade|Schokollade
+Skelett|Skelet|Skellet
+Theater|Teater|Theatter
+Thermometer|Termometer|Thermometter
+Universum|Unniversum|Universumm
+Vampir|Vampier|Fampir
+Zirkus|Zirckus|Zirkkus
+Zitrone|Zittrone|Zitrohne
+Zylinder|Zillinder|
+@3|Wörter mit schwierigen Silben
+Aufmerksamkeit|Aufmercksamkeit|Aufmerksammkeit
+Ausnahme|Ausname|Ausnahmme
+Begeisterung|Begeissterung|
+Beobachtung|Beobbachtung|
+Begegnung|Begeggnung|
+Beschreibung|Beschraibung|
+Beziehung|Bezieung|
+Entscheidung|Entschaidung|
+Entschuldigung|Entschulldigung|
+Entwicklung|Entwiklung|
+Entfernung|Entferrnung|
+Erinnerung|Erinerung|Errinnerung
+Erklärung|Erklährung|Erklärrung
+Erlaubnis|Erlaubniss|
+Ernährung|Ernärung|Ernährrung
+Erwartung|Erwarrtung|
+Gelegenheit|Gelegenhait|
+Gemeinschaft|Gemainschaft|Gemeinschafft
+Geschwindigkeit|Geschwindigkait|Geschwinndigkeit
+Gewohnheit|Gewonheit|Gewohnhait
+Gleichgewicht|Glaichgewicht|
+Herausforderung|Herausfoderung|Herausforderrung
+Hindernis|Hinderniss|
+Jahreszeit|Jareszeit|Jahresszeit
+Lieblingsfarbe|Lieblingsfarbbe|Liblingsfarbe
+Mannschaftsspiel|Manschaftsspiel|Mannschaftspil
+Mitgefühl|Mitgefül|Mittgefühl
+Nachricht|Nachrichtt|
+Neugier|Neugir|Neugiehr
+Rechtschreibung|Rechtschraibung|Rechschreibung
+Schwierigkeiten|Schwirigkeiten|Schwierikeiten
+Sonnenuntergang|Sonenuntergang|
+Überraschung|Überaschung|
+Verantwortung|Ferantwortung|Verantworrtung
+Verbindung|Ferbindung|
+Verständnis|Verständniss|Verstendnis
+Vertrauen|Fertrauen|
+Vorstellung|Forstellung|Vorstelung
+Wahrheit|Warheit|Wahrhait
+Wanderung|Wanderrung|
+Werkzeug|Werckzeug|Werkzeuk
+Zahnarzt|Zanarzt|
+Zusammenarbeit|Zusamenarbeit|Zusammenarbait
+@3|Gross- und Kleinschreibung / Wortwahl im Satz
+seit|seid|seitt|Wir wohnen ___ einem Jahr hier.
+seid|seit|seitt|Ihr ___ heute sehr schnell.
+das|dass|daas|Ich sehe ___ Haus.
+dass|das||Ich hoffe, ___ du morgen kommst.
+wieder|wider|widder|Morgen sehen wir uns ___.
+wider|wieder||Er handelt ___ besseres Wissen.
+Morgen|morgen|Morgenn|Am frühen ___ gehen wir los.
+morgen|Morgen|morgenn|Wir gehen ___ ins Kino.
+Malen|malen||Das ___ macht mir Spass.
+malen|Malen||Wir ___ ein Bild.
+Lesen|lesen||Beim ___ vergesse ich die Zeit.
+lesen|Lesen||Wir ___ gemeinsam ein Buch.
+Schwimmen|schwimmen|Schwimen|Zum ___ gehen wir ins Hallenbad.
+schwimmen|Schwimmen|schwimen|Wir ___ im See.
+Essen|essen||Das ___ schmeckt gut.
+essen|Essen||Wir ___ heute Pizza.
+Laufen|laufen|Lauffen|Beim ___ werde ich warm.
+laufen|Laufen|lauffen|Wir ___ schnell nach Hause.
+Spielen|spielen|Spilen|Das ___ macht Freude.
+spielen|Spielen|spilen|Wir ___ im Garten.
+Schreiben|schreiben|Schraiben|Beim ___ achte ich auf die Wörter.
+schreiben|Schreiben|schraiben|Wir ___ einen Brief.
+Gute|gute|Gutte|Ich wünsche dir alles ___.
+gute|Gute|gutte|Das ist eine ___ Idee.
+Beste|beste|Besste|Du hast dein ___ gegeben.
+beste|Beste|besste|Das ist die ___ Lösung.
+Angst|angst|Angsst|Ich habe keine ___.
+Freude|freude|Froide|Das macht mir grosse ___.
+@2|s oder ss
+Gruss|Grus|Gruhs
+Spass|Spas|Spahs
+Fluss|Flus|Fluhs
+Schluss|Schlus|Schluhs
+Kuss|Kus|Kuhs
+Nuss|Nus|Nuhs
+Fass|Fas|Fahs
+Pass|Pas|Pahs
+Glas|Glass|Glahs
+Gras|Grass|Grahs
+Hase|Hasse|Hahse|Der ___ hoppelt über die Wiese.
+Nase|Nasse|Nahse|Ich rieche mit meiner ___.
+Wespe|Wesspe|Wehspe
+Rose|Rosse|Rohse|Im Garten blüht eine rote ___.
+reisen|reissen|raisen|Wir ___ mit dem Zug nach Bern.
+reissen|reisen||Wir ___ das Papier in kleine Stücke.
+weiss|weis|waiss|Der Schnee ist ___.
+heiss|heis|haiss
+gross|gros|grohs
+süss|süs|sühss
+müssen|müsen|mühssen
+lassen|lasen|lahssen|Wir ___ die Katze ins Haus.
+besser|beser|behsser
+böse|bösse|böhse
+Wasserfall|Waserfall|Wasserfal
+Schloss|Schlos|Schlohs
+Schlüsselbund|Schlüselbund|Schlüsselbunt
+@3|Anspruchsvolle Wörter
+Portemonnaie|Portemonaie|Portemonai
+Restaurant|Restorant|Restauran
+Rendezvous|Randevous|Rendezvouz
+Reparatur|Reperatur|
+Vegetarier|Vegetarijer|Veggetarier
+Vokabular|Vockabular|Vokabullar
+Voraussetzung|Vorraussetzung|
+Quittung|Quitung|
+Quartier|Kwartier|Quartir
+Qualität|Kualität|Qualietet
+Geografie|Geograffie|
+Physik|Fysik|Physick
+Chemie|Kemie|Chemmie
+Architekt|Architeckt|Architegt
+Champion|Schampion|
+Chronik|Kronick|Chronick

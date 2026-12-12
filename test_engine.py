@@ -1,0 +1,43 @@
+import unittest
+import random
+from pathlib import Path
+import xml.etree.ElementTree as ET
+from engine import load_items, select_round, score, stats
+
+class TestEngine(unittest.TestCase):
+    def setUp(self): self.items=load_items()
+    def test_corpus(self):
+        self.assertGreaterEqual(len(self.items),450)
+        self.assertEqual(len({q['id'] for q in self.items}),len(self.items))
+        for q in self.items:
+            self.assertNotIn(q['correct'],q['wrong'])
+            self.assertTrue(q['wrong'])
+            self.assertNotIn('ß',q['correct'])
+            self.assertTrue(not q['sentence'] or q['sentence'].count('___')==1)
+        self.assertTrue(all(v>=100 for v in stats(self.items).values()))
+    def test_rounds(self):
+        for level in range(4):
+            seen=set(); rng=random.Random(42)
+            for _ in range(5):
+                rnd,new=select_round(self.items,level,seen,rng)
+                ids={q['id'] for q in rnd}
+                self.assertEqual(len(ids),20)
+                self.assertFalse(ids & seen)
+                self.assertTrue(ids<=new)
+                for q in rnd:
+                    self.assertEqual(q['options'].count(q['correct']),1)
+                    self.assertTrue(2<=len(q['options'])<=3)
+                    self.assertTrue(level==0 or q['level']==level)
+                seen=new
+    def test_exhaustion(self):
+        seen={q['id'] for q in self.items}
+        rnd,new=select_round(self.items,1,seen,random.Random(12))
+        self.assertEqual(len({q['id'] for q in rnd}),20)
+        self.assertTrue(all(q['id'] in new for q in self.items if q['level']!=1))
+    def test_score(self):
+        self.assertEqual(score([{'chosen':'a','correct':'a'},{'chosen':'a','correct':'b'}]),1)
+    def test_svg_steps(self):
+        root=ET.parse(Path(__file__).with_name('insel.svg')).getroot()
+        self.assertEqual([int(e.attrib['data-step']) for e in root.iter() if 'data-step' in e.attrib],list(range(1,21)))
+
+if __name__=='__main__': unittest.main()
