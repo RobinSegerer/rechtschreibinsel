@@ -46,3 +46,6 @@ Unter Settings → Pages den Branch `main` und `/ (root)` auswählen. `index.htm
 
 ## Fehler wiederholen
 Falsch beantwortete Aufgaben werden in die nächste 20er-Runde übernommen, auch bei einem Stufenwechsel. Richtige Antworten entfernen sie aus der Fehlerliste. Die übrigen Plätze werden möglichst mit neuen Aufgaben gefüllt. Die HTML-Version speichert die Fehlerliste lokal im Browser, die Streamlit-Version innerhalb der laufenden Sitzung.
+
+## Korpusrevision
+Siehe [Korpusrevision](KORPUS_REVISION.md). Die optionale fünfte Spalte in `aufgaben.txt` überschreibt die Kategorie eines einzelnen Items, ohne dessen ID zu verändern. Zwei Optionen sind bei gezielten Kontrasten bewusst zulässig.

@@ -7,18 +7,19 @@ from collections import Counter
 ROUND_SIZE = 20
 LEVELS = {1: 'Entdecker', 2: 'Abenteurer', 3: 'Wortprofi'}
 NOTES = {
-    "Doppelkonsonanten": "Achte auf die Konsonanten: Nach einem kurzen betonten Vokal stehen häufig zwei Konsonanten. Bei k und z schreibt man oft ck und tz.",
+    "Doppelkonsonanten": "Nach einem kurzen betonten Vokal schreibt man häufig einen doppelten Konsonanten, wenn nur ein Konsonantenlaut folgt. Für k und z schreibt man dann meist ck und tz. In zusammengesetzten Wörtern bleiben die Wortbausteine erhalten.",
     "ie oder i": "Ein langes i schreibt man häufig ie. Einige Wörter werden jedoch mit i geschrieben – diese kannst du dir als Merkwörter einprägen.",
     "Sch, ch, sp und st": "Achte auf die Buchstabengruppe. Am Wortanfang schreibt man häufig sp oder st, auch wenn man sch hört.",
     "Umlaute und Zwielaute": "Achte besonders auf ä, ö, ü, au, äu, eu und ei.",
     "Endlaute": "Verlängern kann helfen: Hund – Hunde, Berg – Berge. So hörst du den letzten Laut besser.",
-    "Dehnungs-h und lange Vokale": "Lange Vokale schreibt man manchmal mit h oder einem Doppelvokal. Nicht jedes lange Wort braucht ein h.",
+    "Dehnungs-h und lange Vokale": "Lange Vokale schreibt man manchmal mit h oder einem Doppelvokal. Nicht jeder lange Vokal braucht ein h.",
     "Umlaute und Wortfamilien": "Suche nach einem verwandten Wort: Baum – Bäume. Wortfamilien können dir beim Schreiben helfen.",
     "Vor- und Nachsilben": "Achte auf häufige Wortbausteine wie ver-, vor-, -nis, -schaft und -heit.",
     "Anspruchsvolle Wörter": "Sprich das Wort langsam in Silben und merke dir die schwierige Stelle.",
     "Wörter mit schwierigen Silben": "Zerlege das Wort in kleinere Wortbausteine und achte auf die schwierige Stelle.",
     "Gross- und Kleinschreibung / Wortwahl im Satz": "Lies den ganzen Satz. Nomen und nominalisierte Verben schreibt man gross; bei ähnlich klingenden Wörtern hilft die Bedeutung.",
-    "s oder ss": "In der Schweizer Rechtschreibung verwendet man ss statt ß. Achte darauf, ob ein Wort mit s oder ss geschrieben wird."
+    "s oder ss": "Nach einem kurzen betonten Vokal schreibt man häufig ss, zum Beispiel Kuss und Fluss. In der Schweiz schreibt man auch bei Wörtern wie Strasse, Fuss und heiss ss. Andere Wörter wie Glas, Gras und Hase haben nur ein s. Merke dir diese Wörter.",
+    "v oder f": "Manche Wörter beginnen mit v, obwohl man f hört, zum Beispiel Vater, Vogel und viele. Diese Wörter kannst du dir als Merkwörter einprägen."
 }
 
 def load_items(path=None):
@@ -35,9 +36,11 @@ def load_items(path=None):
             assert level in LEVELS and category in NOTES, (lineno, raw)
             continue
         parts = [p.strip() for p in raw.split('|')]
-        assert len(parts) in (3, 4), (lineno, raw)
+        assert len(parts) in (3, 4, 5), (lineno, raw)
         correct, *wrong = parts[:3]
-        sentence = parts[3] if len(parts) == 4 else ''
+        sentence = parts[3] if len(parts) >= 4 else ''
+        item_category = parts[4] if len(parts) == 5 else category
+        assert item_category in NOTES, (lineno, raw)
         assert not sentence or sentence.count('___') == 1, (lineno, raw)
         key = (correct, sentence)
         if key in seen:
@@ -47,7 +50,7 @@ def load_items(path=None):
         wrong = list(dict.fromkeys(w for w in wrong if w and w != correct and not re.search(r'\s|(.)\1\1', w)))
         if not wrong:
             raise ValueError(f'Keine brauchbare falsche Lösung in Zeile {lineno}: {raw}')
-        items.append(dict(id=f'w{lineno:04}', level=level, category=category, correct=correct,
+        items.append(dict(id=f'w{lineno:04}', level=level, category=item_category, correct=correct,
                           wrong=wrong, sentence=sentence))
     return items
 

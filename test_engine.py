@@ -15,6 +15,16 @@ class TestEngine(unittest.TestCase):
             self.assertNotIn('ß',q['correct'])
             self.assertTrue(not q['sentence'] or q['sentence'].count('___')==1)
         self.assertTrue(all(v>=100 for v in stats(self.items).values()))
+    def test_review_corrections(self):
+        by_id = {q['id']: q for q in self.items}
+        self.assertEqual(len(by_id), 478)
+        self.assertEqual(by_id['w0447']['correct'], 'Bestes')
+        self.assertEqual(by_id['w0447']['wrong'], ['bestes'])
+        self.assertEqual(by_id['w0059']['category'], 'Umlaute und Zwielaute')
+        self.assertEqual(by_id['w0297']['category'], 'v oder f')
+        self.assertEqual(by_id['w0318']['category'], 'Wörter mit schwierigen Silben')
+        for key in ('w0107', 'w0192', 'w0230', 'w0452'):
+            self.assertIn('___', by_id[key]['sentence'])
     def test_rounds(self):
         for level in range(4):
             seen=set(); rng=random.Random(42)

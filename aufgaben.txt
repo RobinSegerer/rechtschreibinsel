@@ -1,6 +1,6 @@
 # Rechtschreibinsel – Aufgabenpool (bereinigte Version)
 @1|Doppelkonsonanten
-Sonne|Sone|Sonnee
+Sonne|Sone|
 Ball|Bal|Bahll
 Mutter|Muter|
 Wasser|Waser|
@@ -25,7 +25,7 @@ Schiff|Schif|
 Schmetterling|Schmeterling|
 Ritter|Riter|
 Trommel|Tromel|
-Rolle|Role|Rollee
+Rolle|Role|
 rennen|renen|
 fallen|falen|
 kommen|komen|
@@ -56,7 +56,7 @@ mieten|miten|miehten
 giessen|gisen|giesen
 tief|tif|tiehf
 viel|vil|viehl
-leise|laise|leisse
+leise|laise|leisse||Umlaute und Zwielaute
 Fisch|Fiesch|Fissch
 Milch|Mielch|Millch
 Kind|Kiend|Kinnd
@@ -67,7 +67,7 @@ Kiste|Kieste|Kisste
 @1|Sch, ch, sp und st
 Schule|Schuhle|Shule
 Schuh|Shuh|Schu
-Schaf|Shaf|Schafh
+Schaf|Shaf|
 Schnee|Shnee|Schne
 Schere|Shere|Schehre
 Schlange|Shlange|Schlangge
@@ -90,7 +90,7 @@ Spinne|Schpinne|Spine
 Spatz|Schpatz|Spaz
 springen|schpringen|sprinngen
 sprechen|schprechen|
-stehen|schtehen|stehnn
+stehen|schtehen|
 stark|schtark|starck
 @1|Umlaute und Zwielaute
 Mäuse|Meuse|Mäusse
@@ -104,9 +104,9 @@ Mädchen|Medchen|
 Hände|Hende|Hännde
 Bälle|Belle|Bäle
 Wälder|Welder|Wällder
-Gärten|Gerten|Gärtten
+Gärten|Gerten|Gärtten|In den ___ wachsen Blumen und Gemüse.
 Käse|Kese|Kässe
-Löwe|Löhwe|Löwew
+Löwe|Löhwe|Löwwe
 Vögel|Vöggel|Vögell
 Möhre|Möre|Möhrre
 König|Könnig|Könieg
@@ -122,9 +122,9 @@ Auto|Autto|
 Maus|Mauhs|Mauss
 Haus|Hauhs|Hauss
 Baum|Baumm|
-Zaun|Zaunn|Zaunh
+Zaun|Zaunn|Zauhn
 Seil|Sail|Seill
-Eis|Ais|Eiss
+Eis|Eiss|
 Kleid|Klaid|Kleidd
 Reise|Raise|Reisse
 @1|Endlaute
@@ -149,16 +149,16 @@ rund|runt|runnd
 lieb|liep|liebb
 klug|kluk|klugg
 @2|Doppelkonsonanten
-Gewitter|Gewiter|
+Gewitter|Gewiter|Gewieter
 Gewimmel|Gewimel|Gewimml
-Bagger|Bager|
-Waffel|Wafel|
+Bagger|Bager|Bägger
+Waffel|Wafel|Wafell
 Messer|Meser|
 Schüssel|Schüsel|Schüssell
 Treppe|Trepe|
 Pudding|Puding|
 Klassenzimmer|Klasenzimmer|Klassenzimer
-Fahrrad|Fahrad|
+Fahrrad|Fahrad|Fahrraad
 Flosse|Flose|
 Pfütze|Pfüze|Pfüttze
 Mütze|Müze|Müttze
@@ -179,17 +179,17 @@ Socken|Soken|Sokken
 Rucksack|Ruksack|Rukksak
 backen|baken|bakken
 packen|paken|pakken
-füttern|fütern|
+füttern|fütern|föttern
 klettern|kletern|
 schwimmen|schwimen|
 essen|esen|
-wissen|wisen|
-vergessen|vergesen|
-flüstern|flüsstern|
+wissen|wisen|wiessen
+vergessen|vergesen|fergessen
+flüstern|flüsstern|flustern
 @2|Dehnungs-h und lange Vokale
 Zahn|Zan|Zahnn
 Zahl|Zal|Zahll
-Uhr|Ur|Uhrr
+Uhr|Ur|Uhrr|Die ___ an der Wand tickt.
 Ohr|Or|Ohrr
 Huhn|Hun|Huhnn
 Stuhlbein|Stulbein|Stuhlbeinn
@@ -199,7 +199,7 @@ Hahn|Han|Hahnn
 Bohne|Bone|Bohhne
 Sohn|Son|Sohhn
 Höhle|Höle|
-Bühne|Büne|
+Bühne|Büne|Bühhne
 Stroh|Stro|Strohh
 Schuhe|Schue|Schuhhe
 Reh|Re|Rehh
@@ -212,22 +212,22 @@ Frühling|Früling|Frühlling
 Gefühl|Gefül|Gefühll
 Nahrung|Narung|Nahrrung
 fahren|faren|fahrren
-zahlen|zalen|
+zahlen|zalen|zahllen
 zählen|zälen|zähllen
 wählen|wälen|wähllen
 wohnen|wonen|wohnnen
-fehlen|felen|
+fehlen|felen|fählen
 fühlen|fülen|fühllen
-nehmen|nemen|
-sehen|seen|sehnn
+nehmen|nemen|nemmen
+sehen|seen|sechen
 gehen|geen|gehenn
 drehen|dreen|drehhen
 Nähe|Näe|Nähhe
 Ruhe|Rue|Ruhhe
-See|Se|
+See|Se|Seeh
 Meer|Mer|Meehr|Wir schwimmen im ___.
 Tee|Te|Teeh
-Boot|Bot|Boht
+Boot|Bot|Boht|Wir fahren mit dem ___ über den See.
 Zoo|Zo|Zooh
 Moos|Mos|Mohs
 Waage|Wage|Wahge|Die ___ zeigt das Gewicht an.
@@ -244,23 +244,23 @@ Kaninchen|Kanienchen|Kaninnchen
 Tiger|Tieger|Tihger
 Biber|Bieber|Bihber
 Igel|Iegel|Iggel
-Lilie|Lillie|
+Lilie|Lillie|Lihlie
 Familie|Familije|Famillie
 Musik|Musiek|Mussik
 Papier|Papir|Pappier
 Klavier|Klavir|Klawier
 Linie|Linije|Lienie
-Ferien|Ferijen|
+Ferien|Ferijen|Fehrien
 Medizin|Medizien|Meddizin
-Schiedsrichter|Schidsrichter|
+Schiedsrichter|Schidsrichter|Schiezrichter
 vielleicht|vileicht|vielleigt
 schwierig|schwirig|schwiehrig
 verlieren|verliren|verliehren
-schliessen|schlissen|
+schliessen|schlissen|schliesen
 ziehen|zien|ziehhen
 frieren|friren|friehren
 kriechen|krichen|kriechhen
-schiessen|schisen||Wir ___ den Ball ins Tor.
+schiessen|schisen|schiesen|Wir ___ den Ball ins Tor.
 @2|Umlaute und Wortfamilien
 Bäckerei|Beckerei|Bäkkerei
 Gepäck|Gepeck|Gepäk
@@ -272,16 +272,16 @@ Getränk|Getrenk|Getränck
 Gefängnis|Gefengnis|Gefängniss
 Verkäufer|Verkeufer|Verkäuffer
 Kräuter|Kreuter|Kräutter
-Sträucher|Streucher|
+Sträucher|Streucher|Sträuscher
 Blätter|Bletter|Bläter
 Körbe|Körrbe|Körbbe
 Zähne|Zäne|Zähnne
 Bücher|Bühcher|
-Früchte|Früschte|Früchteh
-Grüsse|Grüse|
-träumen|treumen|
+Früchte|Früschte|Fruchte|Die ___ sind reif.
+Grüsse|Grüse|Grühse
+träumen|treumen|träuhmen
 säubern|seubern|säubbern
-aufwärmen|aufwermen|
+aufwärmen|aufwermen|aufwährmen
 erzählen|erzälen|erzehlen
 gefährlich|gefärlich|geferlich
 kräftig|kreftig|kräfftig
@@ -293,9 +293,9 @@ verstecken|ferstecken|verstekken
 Verkehr|Ferkehr|Verker
 verwandt|ferwandt|verwannt
 verzeihen|ferzeihen|verzeihhen
-Vorsicht|Forsicht|
-Vogelhaus|Fogelhaus|Vogelhauss
-Vater|Fater|Vatter
+Vorsicht|Forsicht|Vorsigt
+Vogelhaus|Fogelhaus|Vogelhauss||v oder f
+Vater|Fater|Vatter||v oder f
 vollständig|follständig|volständig
 Vorrat|Forrat|Vorat
 vorbei|forbei|vorbai
@@ -315,7 +315,7 @@ Möglichkeit|Möglichkait|
 @2|Endlaute
 Abend|Abent|Abendd
 Brotkorb|Brotkorp|Brotkorbb
-Kleidungsstück|Kleidungstück|Kleidungsstük
+Kleidungsstück|Kleidungstück|Kleidungsstük||Wörter mit schwierigen Silben
 Geld|Gelt|Gelld
 Gold|Golt|Golld
 Feld|Felt|Felld
@@ -334,35 +334,35 @@ fremd|fremt|fremmd
 wild|wilt|willd
 mutig|mutik|muttig
 fertig|fertik|ferttig
-richtig|richtik|
+richtig|richtik|riechtig
 @3|Anspruchsvolle Wörter
 Abenteuer|Abenteur|
 Adresse|Addresse|Adrese
 Apotheke|Apoteke|Appotheke
 Bibliothek|Bibliotek|Bibbliothek
-Computer|Computter|
+Computer|Computter|Komputer
 Detektiv|Detektif|Detecktiv
 Dinosaurier|Dinnosaurier|
 Elefant|Ellefant|Elefannt
-Experiment|Experriment|
+Experiment|Experriment|Eksperiment
 Fantasie|Fantassie|
 Fotografie|Fotograffie|
 Giraffe|Girafe|Girraffe
 Gymnasium|Gimnasium|Gymnassium
 Insekt|Inseckt|Innsekt
 Instrument|Instrumment|Instrrument
-Känguru|Känguruhh|Kängurru
-Katastrophe|Katastrrophe|Katastrohpe
+Känguru|Känguruh|Kenguru
+Katastrophe|Katastrofe|Katastrrophe
 Krokodil|Krockodil|Krokodiell
 Labyrinth|Labyrint|Labyrrinth
 Marienkäfer|Marienkefer|Marienkäffer
 Mathematik|Matematik|Mathematick
-Mikroskop|Mikroskopp|
+Mikroskop|Mikroskopp|Mickroskop
 Museum|Museumm|Musseum
-Orchester|Orckester|
+Orchester|Orckester|Orkester
 Pinguin|Pingguin|Pinguien
 Polizei|Pollizei|Polizai
-Prinzessin|Prinzesin|
+Prinzessin|Prinzesin|Printzessin
 Reptil|Reptiel|Repptil
 Rhythmus|Rythmus|Rhytmus
 Roboter|Robboter|Robotter
@@ -374,40 +374,40 @@ Universum|Unniversum|Universumm
 Vampir|Vampier|Fampir
 Zirkus|Zirckus|Zirkkus
 Zitrone|Zittrone|Zitrohne
-Zylinder|Zillinder|
+Zylinder|Zillinder|Zilinder
 @3|Wörter mit schwierigen Silben
 Aufmerksamkeit|Aufmercksamkeit|Aufmerksammkeit
 Ausnahme|Ausname|Ausnahmme
 Begeisterung|Begeissterung|
-Beobachtung|Beobbachtung|
-Begegnung|Begeggnung|
+Beobachtung|Beobbachtung|Beobagtung
+Begegnung|Begeggnung|Begeknung
 Beschreibung|Beschraibung|
-Beziehung|Bezieung|
+Beziehung|Bezieung|Beziehhung
 Entscheidung|Entschaidung|
 Entschuldigung|Entschulldigung|
-Entwicklung|Entwiklung|
+Entwicklung|Entwiklung|Entwikklung
 Entfernung|Entferrnung|
 Erinnerung|Erinerung|Errinnerung
 Erklärung|Erklährung|Erklärrung
-Erlaubnis|Erlaubniss|
+Erlaubnis|Erlaubniss|Erleubnis
 Ernährung|Ernärung|Ernährrung
 Erwartung|Erwarrtung|
 Gelegenheit|Gelegenhait|
 Gemeinschaft|Gemainschaft|Gemeinschafft
 Geschwindigkeit|Geschwindigkait|Geschwinndigkeit
 Gewohnheit|Gewonheit|Gewohnhait
-Gleichgewicht|Glaichgewicht|
+Gleichgewicht|Glaichgewicht|Gleichgewigt
 Herausforderung|Herausfoderung|Herausforderrung
-Hindernis|Hinderniss|
+Hindernis|Hinderniss|Hindernies
 Jahreszeit|Jareszeit|Jahresszeit
 Lieblingsfarbe|Lieblingsfarbbe|Liblingsfarbe
 Mannschaftsspiel|Manschaftsspiel|Mannschaftspil
 Mitgefühl|Mitgefül|Mittgefühl
-Nachricht|Nachrichtt|
+Nachricht|Nachrichtt|Nachrischt
 Neugier|Neugir|Neugiehr
 Rechtschreibung|Rechtschraibung|Rechschreibung
 Schwierigkeiten|Schwirigkeiten|Schwierikeiten
-Sonnenuntergang|Sonenuntergang|
+Sonnenuntergang|Sonenuntergang|Sonnenuntergank
 Überraschung|Überaschung|
 Verantwortung|Ferantwortung|Verantworrtung
 Verbindung|Ferbindung|
@@ -417,39 +417,39 @@ Vorstellung|Forstellung|Vorstelung
 Wahrheit|Warheit|Wahrhait
 Wanderung|Wanderrung|
 Werkzeug|Werckzeug|Werkzeuk
-Zahnarzt|Zanarzt|
+Zahnarzt|Zanarzt|Zahnartzt
 Zusammenarbeit|Zusamenarbeit|Zusammenarbait
 @3|Gross- und Kleinschreibung / Wortwahl im Satz
-seit|seid|seitt|Wir wohnen ___ einem Jahr hier.
-seid|seit|seitt|Ihr ___ heute sehr schnell.
-das|dass|daas|Ich sehe ___ Haus.
+seit|seid||Wir wohnen ___ einem Jahr hier.
+seid|seit||Ihr ___ heute sehr schnell.
+das|dass||Ich sehe ___ Haus.
 dass|das||Ich hoffe, ___ du morgen kommst.
-wieder|wider|widder|Morgen sehen wir uns ___.
+wieder|wider||Morgen sehen wir uns ___.
 wider|wieder||Er handelt ___ besseres Wissen.
-Morgen|morgen|Morgenn|Am frühen ___ gehen wir los.
-morgen|Morgen|morgenn|Wir gehen ___ ins Kino.
+Morgen|morgen||Am frühen ___ gehen wir los.
+morgen|Morgen||Wir gehen ___ ins Kino.
 Malen|malen||Das ___ macht mir Spass.
 malen|Malen||Wir ___ ein Bild.
 Lesen|lesen||Beim ___ vergesse ich die Zeit.
 lesen|Lesen||Wir ___ gemeinsam ein Buch.
-Schwimmen|schwimmen|Schwimen|Zum ___ gehen wir ins Hallenbad.
-schwimmen|Schwimmen|schwimen|Wir ___ im See.
+Schwimmen|schwimmen||Zum ___ gehen wir ins Hallenbad.
+schwimmen|Schwimmen||Wir ___ im See.
 Essen|essen||Das ___ schmeckt gut.
 essen|Essen||Wir ___ heute Pizza.
-Laufen|laufen|Lauffen|Beim ___ werde ich warm.
-laufen|Laufen|lauffen|Wir ___ schnell nach Hause.
-Spielen|spielen|Spilen|Das ___ macht Freude.
-spielen|Spielen|spilen|Wir ___ im Garten.
-Schreiben|schreiben|Schraiben|Beim ___ achte ich auf die Wörter.
-schreiben|Schreiben|schraiben|Wir ___ einen Brief.
-Gute|gute|Gutte|Ich wünsche dir alles ___.
-gute|Gute|gutte|Das ist eine ___ Idee.
-Beste|beste|Besste|Du hast dein ___ gegeben.
-beste|Beste|besste|Das ist die ___ Lösung.
-Angst|angst|Angsst|Ich habe keine ___.
-Freude|freude|Froide|Das macht mir grosse ___.
+Laufen|laufen||Beim ___ werde ich warm.
+laufen|Laufen||Wir ___ schnell nach Hause.
+Spielen|spielen||Das ___ macht Freude.
+spielen|Spielen||Wir ___ im Garten.
+Schreiben|schreiben||Beim ___ achte ich auf die Wörter.
+schreiben|Schreiben||Wir ___ einen Brief.
+Gute|gute||Ich wünsche dir alles ___.
+gute|Gute||Das ist eine ___ Idee.
+Bestes|bestes||Du hast dein ___ gegeben.
+beste|Beste||Das ist die ___ Lösung.
+Angst|angst||Ich habe keine ___.
+Freude|freude||Das macht mir grosse ___.
 @2|s oder ss
-Gruss|Grus|Gruhs
+Gruss|Grus|Gruhs|Ich schicke dir einen lieben ___.
 Spass|Spas|Spahs
 Fluss|Flus|Fluhs
 Schluss|Schlus|Schluhs
@@ -463,7 +463,7 @@ Hase|Hasse|Hahse|Der ___ hoppelt über die Wiese.
 Nase|Nasse|Nahse|Ich rieche mit meiner ___.
 Wespe|Wesspe|Wehspe
 Rose|Rosse|Rohse|Im Garten blüht eine rote ___.
-reisen|reissen|raisen|Wir ___ mit dem Zug nach Bern.
+reisen|reissen||Wir ___ mit dem Zug nach Bern.
 reissen|reisen||Wir ___ das Papier in kleine Stücke.
 weiss|weis|waiss|Der Schnee ist ___.
 heiss|heis|haiss
@@ -480,16 +480,16 @@ Schlüsselbund|Schlüselbund|Schlüsselbunt
 Portemonnaie|Portemonaie|Portemonai
 Restaurant|Restorant|Restauran
 Rendezvous|Randevous|Rendezvouz
-Reparatur|Reperatur|
+Reparatur|Reperatur|Reparratur
 Vegetarier|Vegetarijer|Veggetarier
 Vokabular|Vockabular|Vokabullar
-Voraussetzung|Vorraussetzung|
-Quittung|Quitung|
+Voraussetzung|Vorraussetzung|Foraussetzung
+Quittung|Quitung|Kwittung
 Quartier|Kwartier|Quartir
 Qualität|Kualität|Qualietet
 Geografie|Geograffie|
 Physik|Fysik|Physick
 Chemie|Kemie|Chemmie
 Architekt|Architeckt|Architegt
-Champion|Schampion|
+Champion|Schampion|Champjon
 Chronik|Kronick|Chronick
