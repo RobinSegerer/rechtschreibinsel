@@ -16,10 +16,14 @@ SVG = Path(__file__).with_name('insel.svg').read_text(encoding='utf-8')
 def island(points):
     svg = re.sub(r'<g data-step="(\d+)"', lambda m: m.group(0) + (' style="display:none"' if int(m[1]) > points else ''), SVG)
     encoded = base64.b64encode(svg.encode()).decode()
-    st.markdown(f'<img src="data:image/svg+xml;base64,{encoded}" alt="Deine Insel: {points} von 20 Bauteilen" style="width:100%;border-radius:20px;display:block;">', unsafe_allow_html=True)
+    st.markdown(f'<img src="data:image/svg+xml;base64,{encoded}" alt="Deine Insel: {points} von 20 Bauteilen" style="width:100%;max-height:26vh;object-fit:contain;border-radius:20px;display:block;">', unsafe_allow_html=True)
 
 st.markdown('''<style>
-.block-container{max-width:760px;padding-top:2rem;padding-bottom:2rem}
+.block-container{max-width:760px;padding-top:1rem;padding-bottom:1rem}
+[data-testid="stVerticalBlock"]{gap:.5rem}
+[data-testid="stHorizontalBlock"]:has(.st-key-next_control){flex-wrap:nowrap!important}
+[data-testid="stHorizontalBlock"]:has(.st-key-next_control)>[data-testid="stColumn"]{min-width:0!important}
+@media(max-width:640px){.block-container{padding:.7rem}.stButton button{min-height:2.75rem}[data-testid="stHorizontalBlock"]:has(.st-key-next_control)>[data-testid="stColumn"]:last-child{flex:0 0 90px!important;width:90px!important}}
 .stButton button{min-height:3.15rem;font-size:1.15rem;border-radius:12px;font-weight:650}
 .stButton button p{font-size:1.15rem} .stProgress>div>div>div>div{background-color:#368878}
 [data-testid="stCaptionContainer"]{font-size:.9rem}
@@ -62,8 +66,13 @@ elif s.stage == 'play':
     st.subheader('Welches Wort ist richtig?')
     if q['sentence']:
         st.markdown(f'### {q["sentence"].replace("___", "________") }')
-    for i, option in enumerate(q['options']):
-        st.button(option, key=f'answer_{s.serial}_{s.idx}_{i}', on_click=choose, args=(option,), disabled=answered, use_container_width=True)
+    left, right = st.columns([3, 1], gap='small', vertical_alignment='center')
+    with left:
+        for i, option in enumerate(q['options']):
+            st.button(option, key=f'answer_{s.serial}_{s.idx}_{i}', on_click=choose, args=(option,), disabled=answered, use_container_width=True)
+    with right:
+        with st.container(key='next_control'):
+            st.button('Fertig →' if s.idx==ROUND_SIZE-1 else 'Weiter →', on_click=advance, key=f'next_{s.serial}_{s.idx}', type='primary', disabled=not answered, use_container_width=True)
     if answered:
         a = s.answers[-1]
         if a['chosen'] == a['correct']:
@@ -74,14 +83,13 @@ elif s.stage == 'play':
             st.write(q['sentence'].replace('___', q['correct']))
         with st.expander('Merktipp'):
             st.write(NOTES[q['category']])
-        st.button('Zur Auswertung' if s.idx==ROUND_SIZE-1 else 'Weiter', on_click=advance, key=f'next_{s.serial}_{s.idx}', type='primary', use_container_width=True)
     st.caption('Du kannst dir so viel Zeit lassen, wie du möchtest.')
 else:
     points = score(s.answers)
     st.subheader('Deine Insel ist fertig für heute!')
     island(points)
     st.markdown(f'### {points} von {ROUND_SIZE} richtig – {points} Bauteile!')
-    st.write('Alle 20 geschafft! ' + ('Du hast die ganze Insel freigeschaltet.' if points==20 else 'In der nächsten Runde kannst du wieder eine Insel bauen.'))
+    st.write('Alle 20 geschafft! ' + ('Du hast die ganze Insel freigeschaltet.' if points==20 else 'Du hast dein Bestes gegeben. In der nächsten Runde kannst du wieder eine Insel bauen.'))
     if points == 20: st.balloons()
     wrong = [a for a in s.answers if a['chosen'] != a['correct']]
     if wrong:
